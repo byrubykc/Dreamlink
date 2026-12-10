@@ -4,9 +4,9 @@ import hashlib
 import random
 import sal
 # creation and modification of the main window (or first, idk)
-### root = tk.Tk()
-### root.title('Dreamlink')
-### root.geometry('393x873')#resolution size of my phone
+root = tk.Tk()
+root.title('Dreamlink')
+root.geometry('393x873')#resolution size of my phone
 
 # im learning tkinter wait
 
@@ -44,4 +44,4 @@ class Posted:
 
 # main class
 
-###root.mainloop()
+root.mainloop()
