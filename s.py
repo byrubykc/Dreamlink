@@ -1,4 +1,4 @@
-lista_sal = ('Gm0', 'eyg', 'CQ3', 'ifl', 'UCr', 'aVM',
+list = ('Gm0', 'eyg', 'CQ3', 'ifl', 'UCr', 'aVM',
              'xtM', 'VdQ', 'FDJ', 'Th0', 'Gmz', 'Y1c',
              'dtg', 'oof', 'Gr2', '9xV', 'FLn', 'Orr',
              'LgJ', 'Uue', 'C0l', 'BNv', 'flu', 'jde',
