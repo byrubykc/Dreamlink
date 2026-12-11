@@ -14,6 +14,25 @@ def hash_password(pwd, *args): # argumento 'args'
     pwd_hash = hashlib.sha256((pwd+s[args]).encode('utf-8')).hexdigest()
     return pwd_hash
 
+def validate_login():
+    pass
+
+def validate_newAccount(em, un, pw):
+    if '@' not in em:
+        print('Value submitted is not an email address.')
+    elif '.' not in em:
+        print('Value submitted is not an email address.')
+
+    if len(un)<5:
+        print('Username needs to have at least 5 digits.')
+    # numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 0]
+    # symbols = ['!', '#', '$', '%', '&', '-', '_', '¿', '?', '*', '+', '~', '=', '¡']
+    if len(pw)<8:
+        print('Password needs to have at least 8 digits.')
+    # for s in symbols:
+    #     if s in pw:
+    pass
+
 def random():
     s = r.randint(0, 200)
     return s
